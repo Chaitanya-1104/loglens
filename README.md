@@ -160,4 +160,3 @@ black loglens/
 ruff check loglens/
 ```
 
-## License
