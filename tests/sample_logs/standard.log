@@ -1,0 +1,58 @@
+2024-01-15 10:00:01,123 INFO [app.server] Server started on port 8080
+2024-01-15 10:00:02,456 INFO [app.auth] User admin logged in from 192.168.1.100
+2024-01-15 10:00:05,789 DEBUG [app.db] Query executed: SELECT * FROM users WHERE id = 123 (45ms)
+2024-01-15 10:00:10,234 INFO [app.api] GET /api/users - 200 23ms
+2024-01-15 10:00:15,567 INFO [app.api] POST /api/orders - 201 156ms
+2024-01-15 10:00:20,890 WARNING [app.db] Slow query detected: SELECT * FROM orders JOIN products (2340ms)
+2024-01-15 10:00:25,123 INFO [app.api] GET /api/products - 200 34ms
+2024-01-15 10:00:30,456 ERROR [app.db] ConnectionTimeoutError: database unreachable at 10.0.0.5:5432
+2024-01-15 10:00:30,789 ERROR [app.db] ConnectionTimeoutError: database unreachable at 10.0.0.5:5432
+2024-01-15 10:00:31,012 ERROR [app.db] ConnectionTimeoutError: database unreachable at 10.0.0.5:5432
+2024-01-15 10:00:31,345 ERROR [app.api] InternalServerError: Failed to process request
+2024-01-15 10:00:31,678 ERROR [app.api] InternalServerError: Failed to process request
+2024-01-15 10:00:32,901 ERROR [app.db] ConnectionTimeoutError: database unreachable at 10.0.0.5:5432
+2024-01-15 10:00:33,234 ERROR [app.api] InternalServerError: Failed to process request
+2024-01-15 10:00:33,567 ERROR [app.db] ConnectionTimeoutError: database unreachable at 10.0.0.5:5432
+2024-01-15 10:00:34,890 ERROR [app.api] InternalServerError: Failed to process request
+2024-01-15 10:00:35,123 ERROR [app.db] ConnectionTimeoutError: database unreachable at 10.0.0.5:5432
+2024-01-15 10:00:35,456 ERROR [app.api] InternalServerError: Failed to process request
+2024-01-15 10:00:36,789 ERROR [app.db] ConnectionTimeoutError: database unreachable at 10.0.0.5:5432
+2024-01-15 10:00:37,012 ERROR [app.api] InternalServerError: Failed to process request
+2024-01-15 10:00:40,345 INFO [app.db] Connection restored to 10.0.0.5:5432
+2024-01-15 10:00:45,678 INFO [app.api] GET /api/users - 200 45ms
+2024-01-15 10:00:50,901 INFO [app.api] GET /api/products - 200 23ms
+2024-01-15 10:01:00,234 WARNING [app.auth] Failed login attempt for user john@example.com from 203.0.113.50
+2024-01-15 10:01:05,567 WARNING [app.auth] Failed login attempt for user john@example.com from 203.0.113.50
+2024-01-15 10:01:10,890 WARNING [app.auth] Failed login attempt for user john@example.com from 203.0.113.50
+2024-01-15 10:01:15,123 ERROR [app.auth] Account locked: john@example.com after 3 failed attempts
+2024-01-15 10:01:20,456 INFO [app.api] GET /api/orders/456 - 200 67ms
+2024-01-15 10:01:25,789 INFO [app.api] PUT /api/users/789 - 200 89ms
+2024-01-15 10:01:30,012 DEBUG [app.cache] Cache hit for key: user_profile_789
+2024-01-15 10:01:35,345 INFO [app.api] DELETE /api/sessions/abc - 204 12ms
+2024-01-15 10:01:40,678 INFO [app.scheduler] Running scheduled task: cleanup_expired_sessions
+2024-01-15 10:01:45,901 INFO [app.scheduler] Cleanup complete: removed 23 expired sessions
+2024-01-15 10:02:00,234 INFO [app.api] GET /api/dashboard - 200 234ms
+2024-01-15 10:02:05,567 WARNING [app.memory] Memory usage at 85%: 6.8GB / 8GB
+2024-01-15 10:02:10,890 INFO [app.api] POST /api/reports - 202 567ms
+2024-01-15 10:02:15,123 ERROR [app.storage] DiskSpaceError: /var/log partition at 95% capacity
+2024-01-15 10:02:20,456 INFO [app.api] GET /api/notifications - 200 34ms
+2024-01-15 10:02:25,789 INFO [app.api] PATCH /api/users/123/settings - 200 45ms
+2024-01-15 10:02:30,012 DEBUG [app.db] Query executed: SELECT settings FROM users WHERE id = 123 (12ms)
+2024-01-15 10:02:35,345 INFO [app.api] GET /api/health - 200 5ms
+2024-01-15 10:02:40,678 INFO [app.api] GET /api/metrics - 200 23ms
+2024-01-15 10:02:45,901 WARNING [app.security] Unusual request pattern detected from 198.51.100.23
+2024-01-15 10:02:50,234 INFO [app.api] POST /api/webhooks - 201 78ms
+2024-01-15 10:02:55,567 INFO [app.api] GET /api/users - 200 34ms
+2024-01-15 10:03:00,890 ERROR [app.external] APIError: Payment gateway timeout after 30000ms
+2024-01-15 10:03:05,123 ERROR [app.external] APIError: Payment gateway timeout after 30000ms
+2024-01-15 10:03:10,456 WARNING [app.external] Retrying payment gateway request (attempt 2/3)
+2024-01-15 10:03:15,789 INFO [app.external] Payment gateway request succeeded on retry
+2024-01-15 10:03:20,012 INFO [app.api] GET /api/orders - 200 56ms
+2024-01-15 10:03:25,345 INFO [app.api] POST /api/checkout - 200 890ms
+2024-01-15 10:03:30,678 INFO [app.email] Email sent: order_confirmation to customer@example.com
+2024-01-15 10:03:35,901 DEBUG [app.cache] Cache miss for key: inventory_product_456
+2024-01-15 10:03:40,234 INFO [app.api] GET /api/inventory - 200 123ms
+2024-01-15 10:03:45,567 INFO [app.api] GET /api/reports/daily - 200 456ms
+2024-01-15 10:03:50,890 INFO [app.scheduler] Running scheduled task: generate_daily_report
+2024-01-15 10:03:55,123 INFO [app.scheduler] Daily report generated successfully
+2024-01-15 10:04:00,456 INFO [app.api] GET /api/health - 200 3ms

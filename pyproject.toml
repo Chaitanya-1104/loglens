@@ -1,0 +1,61 @@
+[project]
+name = "loglens"
+version = "0.1.0"
+description = "A powerful CLI log analyzer and debugger for developers"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Developer", email = "developer@example.com"}
+]
+requires-python = ">=3.12"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Debuggers",
+    "Topic :: System :: Logging",
+]
+keywords = ["log", "analyzer", "debugger", "cli", "logs", "error-detection"]
+
+dependencies = [
+    "click>=8.1.0",
+    "rich>=13.0.0",
+    "loguru>=0.7.0",
+    "jinja2>=3.1.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "black>=23.0",
+    "ruff>=0.1.0",
+]
+dashboard = [
+    "streamlit>=1.25.0",
+]
+
+[project.scripts]
+loglens = "loglens.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=loglens --cov-report=html"
+
+[tool.black]
+line-length = 88
+
+[tool.ruff]
+line-length = 88
+select = ["E", "W", "F"]
+
+[tool.setuptools.packages.find]
+include = ["loglens*"]
+exclude = ["tests*"]
